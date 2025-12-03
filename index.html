@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AK Programmer — Facebook Page Website</title>
+<meta name="description" content="AK Programmer — প্রিমিয়াম ওয়েবসাইট তৈরি করি। দ্রুত, মোবাইল-ফ্রেন্ডলি ও SEO-ready ল্যান্ডিং পেজ।">
+
+<!-- Open Graph / Social preview (update image/url when ready) -->
+<meta property="og:title" content="AK Programmer — Website Developer">
+<meta property="og:description" content="প্রিমিয়াম ওয়েবসাইট বানাই যা আপনার Facebook পেজ থেকে কাস্টমার আনতে সাহায্য করে।">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com">
+
+<!-- Minimal CSS (dark neon, mobile first) -->
+<style>
+:root{
+  --bg:#040405; --neon:#00eaff; --neon2:#0077ff; --card:rgba(255,255,255,0.03);
+  --accent:#00ffd1;
+  font-family: "Poppins", system-ui, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:
+  radial-gradient(circle at 10% 10%, rgba(0,140,255,0.03), transparent 6%),
+  var(--bg); color:#fff;-webkit-font-smoothing:antialiased}
+.container{max-width:980px;margin:0 auto;padding:18px}
+
+/* Top small logo (fixed) */
+.site-brand{
+  position:fixed; top:14px; left:14px; z-index:999;
+  display:flex; gap:10px; align-items:center; padding:8px 10px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:10px; border:1px solid rgba(0,255,255,0.06); backdrop-filter: blur(6px);
+  transform:scale(0.92);
+}
+.logo-circle{width:40px;height:40px;border-radius:8px;
+  background:linear-gradient(135deg,var(--neon),var(--neon2));
+  display:flex;align-items:center;justify-content:center;font-weight:700}
+.brand-text{line-height:1}
+.brand-text h1{font-size:14px;margin:0}
+.brand-text p{font-size:11px;margin:0;opacity:0.8}
+
+/* hero */
+.hero{padding:120px 12px 28px;text-align:center}
+.hero-card{display:inline-block;padding:18px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.03); box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+.hero h2{margin:0 0 8px;color:var(--neon)}
+.hero p{margin:0 0 14px;color:rgba(255,255,255,0.85)}
+
+/* CTA button */
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--neon),var(--neon2));
+ color:#001018;font-weight:700;text-decoration:none}
+
+/* sections */
+.section{margin:18px 0;padding:16px;border-radius:12px;background:var(--card);border:1px solid rgba(255,255,255,0.03)}
+.section h3{margin:0 0 8px;color:var(--neon);font-size:18px}
+
+/* services / portfolio */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border:1px solid rgba(255,255,255,0.02)}
+.card p{margin:8px 0 0;color:rgba(255,255,255,0.82);font-size:14px}
+
+/* contact */
+.contact-row{display:flex;gap:12px;flex-wrap:wrap}
+.contact-card{flex:1 1 260px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03)}
+.contact-card strong{display:block;margin-bottom:6px}
+
+/* footer */
+.footer{padding:18px;text-align:center;color:rgba(255,255,255,0.6);font-size:13px;margin-top:18px}
+
+/* responsive small tweaks */
+@media (max-width:560px){
+  .site-brand{left:10px; top:10px;padding:6px;transform:scale(0.88)}
+  .hero{padding-top:96px}
+}
+</style>
+</head>
+<body>
+  <!-- fixed small brand -->
+  <div class="site-brand" aria-hidden="false">
+    <div class="logo-circle">AK</div>
+    <div class="brand-text">
+      <h1>AK Programmer</h1>
+      <p>Website Developer</p>
+    </div>
+  </div>
+
+  <main class="container" role="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <h2>আপনার Facebook পেজের জন্য প্রিমিয়াম ওয়েবপেজ</h2>
+        <p>আমি দ্রুত, মোবাইল-ফাস্ট ও কনভার্টিং ল্যান্ডিং পেজ তৈরি করি — যা আপনার পেজ ভিজিটরকে কাস্টমারে রূপান্তর করবে।</p>
+        <!-- Replace href with your FB page URL -->
+        <a class="btn" href="https://facebook.com/YourPageName" target="_blank" rel="noopener">আমার Facebook পেজ দেখুন</a>
+      </div>
+    </section>
+
+    <!-- About / Services -->
+    <section class="section" id="about">
+      <h3>আমাদের সেবা</h3>
+      <div class="grid" style="margin-top:8px">
+        <div class="card">
+          <strong>পার্সোনাল পেজ / ব্র্যান্ডিং</strong>
+          <p>Facebook পেজিং থেকে প্রোফেশনাল সাইট — ব্র্যান্ডিং ও কনভার্সন বাড়াতে।</p>
+        </div>
+        <div class="card">
+          <strong>ল্যান্ডিং পেজ (Promo)</strong>
+          <p>কাস্টম অফার/ডিসকাউন্ট বা সার্ভিস-বুকিংয়ের জন্য অপ্টিমাইজড পেজ।</p>
+        </div>
+        <div class="card">
+          <strong>কন্ট্যাক্ট ও সাপোর্ট</strong>
+          <p>ওয়েবফর্ম / WhatsApp-বাটন / মেইল লিঙ্ক দিয়ে সহজ যোগাযোগ।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Demos -->
+    <section class="section" id="portfolio">
+      <h3>দেখুন — ডেমো</h3>
+      <div class="grid" style="margin-top:8px">
+        <div class="card">
+          <strong>Business Landing</strong>
+          <p>স্টার্টআপ ও সেবা-বিক্রির জন্য দ্রুত কনভার্টিং ল্যান্ডিং পেজ।</p>
+        </div>
+        <div class="card">
+          <strong>Personal Portfolio</strong>
+          <p>ক্রিয়েটিভ ও ফ্রিল্যান্সারদের জন্য আধুনিক পোর্টফোলিও।</p>
+        </div>
+        <div class="card">
+          <strong>Shop Preview</strong>
+          <p>সিম্পল প্রোডাক্ট গ্রিড ও কাস্টমার-ফ্রেন্ডলি চেকআউট লিংক।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h3>যোগাযোগ</h3>
+      <div class="contact-row" style="margin-top:8px">
+        <div class="contact-card">
+          <strong>ফোন</strong>
+          <div>01848041604</div>
+        </div>
+        <div class="contact-card">
+          <strong>ইমেইল</strong>
+          <div>ahammedkawser@example.com</div>
+        </div>
+        <div class="contact-card">
+          <strong>সরাসরি মেসেজ (WhatsApp)</strong>
+          <div><a href="https://wa.me/8801848041604" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">WhatsApp-এ পাঠান</a></div>
+        </div>
+      </div>
+      <p style="margin-top:12px;color:rgba(255,255,255,0.8)">আপনি চাইলে আমি এই পেজে Booking Form, Payment Link, বা Facebook Pixel/Meta Tags যুক্ত করে দিব — যাতে আপনি বিজ্ঞাপন চালালে ফল ঠিক দেখা যায়।</p>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> AK Programmer — আপনার Facebook পেজের জন্য ওয়েবসাইটি তৈরি করছি</footer>
+  </main>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
